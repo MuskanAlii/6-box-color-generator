@@ -1,0 +1,47 @@
+/* Page ka background aur font set kar rahe hain */
+body {
+  background-color: #fdf6e3;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 2vw;
+}
+
+/* Heading style */
+h1 {
+  font-size: 3vw;
+  color: #333;
+  margin-bottom: 2vw;
+}
+
+/* Box container layout */
+.box {
+  width: 15vw;
+  height: 10vw;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5vw;
+  font-weight: bold;
+  border-radius: 10px;
+  margin: 1vw;
+  background-color: #ffffff;
+  border: 2px solid #333;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Button style */
+button {
+  margin-top: 2vw;
+  padding: 1vw 2vw;
+  font-size: 1.5vw;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #555;
+}
